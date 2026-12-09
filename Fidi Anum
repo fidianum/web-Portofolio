@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio - Fidi Anum</title>
+    <title>Portofolio - Fidi Anum Almirah Daaniazia</title>
     <!-- Google Fonts & Font Awesome Icons -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -79,6 +79,7 @@
             justify-content: center;
             gap: 15px;
             margin-top: 15px;
+            flex-wrap: wrap;
         }
 
         .social-btn {
@@ -194,11 +195,10 @@
       
         <header>
             <img src="WhatsApp Image 2026-12-09 at 08.26.49.jpeg" alt="Fidi Anum Almirah Daaniazia" class="profile-img">
-            <h1>Fidi Anum Almirah Daaniazia
-            </h1>
+            <h1>Fidi Anum Almirah Daaniazia</h1>
             <p class="subtitle">Siswi XI TJKT 2 - SMKN 1 Blitar</p>
             <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto 15px auto; font-size: 14px;">
-                Hai hai teman² , perkenalkan namaku fidi anum almirah daaniazia aku seorang pelajar yang bersekolah di SMKN 1 BLITAR , aku masuk jurusan TJKT ( TEKNIK KOMPUTER JARINGAN DAN TELEKOMUNIKASI ) , ouh ya kalau kalian tanya tentang hobi ku , apa ya aku juga bingung cuman ada keseringan kegiatan yang suka aku lakukan seperti memesak , membuat kue dan shopping sih . Salam kenal ya teman teman
+                Hai teman-teman! Perkenalkan, namaku Fidi Anum Almirah Daaniazia. Aku seorang pelajar yang bersekolah di SMKN 1 Blitar pada jurusan TJKT (Teknik Komputer Jaringan dan Telekomunikasi). Kalau ditanya tentang hobi, kegiatan yang paling sering aku lakukan adalah memasak, membuat kue, dan shopping. Salam kenal ya, teman-teman!
             </p>
             
             <div class="social-links">
@@ -272,12 +272,12 @@
             <form id="saranForm">
                 <div style="margin-bottom:12px;">
                     <label style="font-size:13px; font-weight:600; display:block; margin-bottom:4px; color:#333;">Nama:</label>
-                    <input type="text" id="nama" placeholder="Type Here..." required style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px; font-size:14px; outline:none;">
+                    <input type="text" id="nama" placeholder="Masukkan nama kamu..." required style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px; font-size:14px; outline:none;">
                 </div>
 
                 <div style="margin-bottom:15px;">
                     <label style="font-size:13px; font-weight:600; display:block; margin-bottom:4px; color:#333;">Pesan / Saran:</label>
-                    <textarea id="pesanSaran" placeholder="Type Here..." required style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px; font-size:14px; resize:none; outline:none;"></textarea>
+                    <textarea id="pesanSaran" placeholder="Tulis pesan atau saran..." required style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px; font-size:14px; resize:none; outline:none;"></textarea>
                 </div>
 
                 <div style="display:flex; justify-content:flex-end; gap:10px;">
@@ -289,7 +289,7 @@
     </div>
 
     <footer>
-        <p>&copy; 2026  Fidi Anum Almirah Daaniazia  All Rights Reserved.</p>
+        <p>&copy; 2026 Fidi Anum Almirah Daaniazia. All Rights Reserved.</p>
     </footer>
 
     <!-- SCRIPT LOGIKA BUKA & TUTUP POP-UP -->
