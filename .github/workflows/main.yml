@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Veronika Putri</title>
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* CSS RESET & VARIABLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        :root {
+            --primary-color: #6C63FF;
+            --secondary-color: #2F2E41;
+            --bg-color: #F8F9FA;
+            --card-bg: #FFFFFF;
+            --text-color: #333333;
+            --text-muted: #666666;
+            --border-radius: 12px;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* HEADER & PROFILE SECTION */
+        header {
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center 15%;
+            display: block;
+            margin: 0 auto 20px auto;
+            border: 3px solid #6C63FF;
+            box-shadow: 0 4px 10px rgba(108, 99, 255, 0.2);
+        }
+
+        header h1 {
+            font-size: 28px;
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+        }
+
+        header .subtitle {
+            font-size: 16px;
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            background-color: #F0F0F0;
+            color: var(--secondary-color);
+            text-decoration: none;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .social-btn:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        /* SECTION STYLES */
+        section {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+
+        section h2 {
+            font-size: 20px;
+            color: var(--secondary-color);
+            border-bottom: 3px solid var(--primary-color);
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+
+        /* SKILLS BADGES */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .skill-badge {
+            background-color: #EEECFF;
+            color: var(--primary-color);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        /* PROJECTS GRID */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            border: 1px solid #EAEAEA;
+            border-radius: 10px;
+            padding: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .project-card h3 {
+            font-size: 18px;
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 15px;
+        }
+
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .project-link:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+      
+        <header>
+            <img src="WhatsApp Image 2026-12-09 at 08.26.49.jpeg" alt="Fidi Anum Almirah Daaniazia" class="profile-img">
+            <h1>Fidi Anum Almirah Daaniazia
+            </h1>
+            <p class="subtitle">Siswi XI TJKT 2 - SMKN 1 Blitar</p>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto 15px auto; font-size: 14px;">
+                Hai hai teman² , perkenalkan namaku fidi anum almirah daaniazia aku seorang pelajar yang bersekolah di SMKN 1 BLITAR , aku masuk jurusan TJKT ( TEKNIK KOMPUTER JARINGAN DAN TELEKOMUNIKASI ) , ouh ya kalau kalian tanya tentang hobi ku , apa ya aku juga bingung cuman ada keseringan kegiatan yang suka aku lakukan seperti memesak , membuat kue dan shopping sih . Salam kenal ya teman teman
+            </p>
+            
+            <div class="social-links">
+                <a href="https://www.instagram.com/jstvrnk?igsi=cm9neGV0Z2pvbHN4" target="_blank" class="social-btn">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+                <a href="https://github.com/whyvlra-sketch" target="_blank" class="social-btn">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <!-- Tombol Saran -->
+                <button type="button" class="social-btn" onclick="openModal()" style="border:none; cursor:pointer;">
+                    <i class="fa-solid fa-paper-plane"></i> Saran
+                </button>
+            </div>
+        </header>
+
+        <section id="skills">
+            <h2>Keahlian & Minat</h2>
+            <div class="skills-container">
+                <span class="skill-badge"><i class="fa-solid fa-code"></i> Pemrograman Web</span>
+                <span class="skill-badge"><i class="fa-solid fa-mobile-screen"></i> Pengembangan Aplikasi</span>
+                <span class="skill-badge"><i class="fa-solid fa-brain"></i> Logika Pemrograman</span>
+                <span class="skill-badge"><i class="fa-solid fa-cube"></i> Desain 3D</span>
+                <span class="skill-badge"><i class="fa-solid fa-music"></i> Musik & Lagu</span>
+                <span class="skill-badge"><i class="fa-solid fa-palette"></i> Melukis</span>
+            </div>
+        </section>
+
+        <!-- DAFTAR PROYEK / TUGAS -->
+        <section id="projects">
+            <h2>Daftar Proyek & Tugas</h2>
+            <div class="projects-grid">
+                
+                <!-- Proyek 1 -->
+                <div class="project-card">
+                    <h3><i class="fa-brands fa-html5" style="color: #E44D26;"></i> Web Development</h3>
+                    <p>Pengembangan antarmuka web (frontend) berbasis struktur HTML dan styling menggunakan CSS.</p>
+                    <a href="https://github.com/whyvlra-sketch" target="_blank" class="project-link">
+                        Lihat Proyek <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Proyek 2 -->
+                <div class="project-card">
+                    <h3><i class="fa-brands fa-js" style="color: #F7DF1E;"></i> Logic & Web Interactive</h3>
+                    <p>Implementasi JavaScript untuk pengolahan logika, interaktivitas halaman web, dan manipulasi data.</p>
+                    <a href="https://github.com/whyvlra-sketch" target="_blank" class="project-link">
+                        Lihat Proyek <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Proyek 3 -->
+                <div class="project-card">
+                    <h3><i class="fa-brands fa-python" style="color: #3776AB;"></i> Python Script / App</h3>
+                    <p>Pemanfaatan bahasa Python untuk pembuatan program sederhana, otomasi, atau pemrosesan logika.</p>
+                    <a href="https://github.com/whyvlra-sketch" target="_blank" class="project-link">
+                        Lihat File Proyek <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <!-- POP-UP FORMULIR SARAN -->
+    <div id="saranModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); justify-content:center; align-items:center; z-index:9999; padding:20px;">
+        <div style="background:#ffffff; padding:25px; border-radius:12px; width:100%; max-width:420px; box-shadow: 0 10px 25px rgba(0,0,0,0.2);">
+            <h3 style="margin-bottom:8px; color:var(--secondary-color); font-size:20px;">Kirim Saran / Pesan</h3>
+            <p style="font-size:13px; color:#666; margin-bottom:15px;">Tuliskan saran atau masukan kamu untuk portofolio ini.</p>
+            
+            <form id="saranForm">
+                <div style="margin-bottom:12px;">
+                    <label style="font-size:13px; font-weight:600; display:block; margin-bottom:4px; color:#333;">Nama:</label>
+                    <input type="text" id="nama" placeholder="Type Here..." required style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px; font-size:14px; outline:none;">
+                </div>
+
+                <div style="margin-bottom:15px;">
+                    <label style="font-size:13px; font-weight:600; display:block; margin-bottom:4px; color:#333;">Pesan / Saran:</label>
+                    <textarea id="pesanSaran" placeholder="Type Here..." required style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px; font-size:14px; resize:none; outline:none;"></textarea>
+                </div>
+
+                <div style="display:flex; justify-content:flex-end; gap:10px;">
+                    <button type="button" onclick="closeModal()" style="padding:10px 18px; background:#e0e0e0; color:#333; border:none; border-radius:8px; cursor:pointer; font-weight:600;">Batal</button>
+                    <button type="submit" style="padding:10px 18px; background:var(--primary-color); color:#fff; border:none; border-radius:8px; cursor:pointer; font-weight:600;">Kirim</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026  Fidi Anum Almirah Daaniazia  All Rights Reserved.</p>
+    </footer>
+
+    <!-- SCRIPT LOGIKA BUKA & TUTUP POP-UP -->
+    <script>
+      function openModal() {
+        document.getElementById("saranModal").style.display = "flex";
+      }
+
+      function closeModal() {
+        document.getElementById("saranModal").style.display = "none";
+      }
+
+      document.getElementById("saranForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+        alert("Terima kasih! Saran kamu berhasil terkirim.");
+        this.reset();
+        closeModal();
+      });
+    </script>
+
+</body>
+</html>
